@@ -9,7 +9,7 @@ for 95 paediatric congenital heart disease (CHD) cases from the ImageCHD cardiac
 - **CT images (ImageCHD, not redistributed here):** https://www.kaggle.com/datasets/xiaoweixumedicalai/imagechd
 
 <p align="center">
-  <img src="figures/paedchd13_labelling_standard.png" alt="PaedCHD-13 labelling standard" width="800">
+  <img src="figures/paedchd13_labelling_standard.png" alt="PaedCHD-13 labelling standard">
 </p>
 <p align="center"><em>The 13 labelled structures and the endpoints used for each (see Table 2 of the paper for the full labelling standard).</em></p>
 
