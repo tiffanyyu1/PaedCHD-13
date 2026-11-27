@@ -8,6 +8,10 @@ for 95 paediatric congenital heart disease (CHD) cases from the ImageCHD cardiac
 - **Masks and diagnosis labels (Zenodo):** https://doi.org/10.5281/zenodo.20745579
 - **CT images (ImageCHD, not redistributed here):** https://www.kaggle.com/datasets/xiaoweixumedicalai/imagechd
 
+![PaedCHD-13 labelling standard](figures/paedchd13_labelling_standard.png)
+
+*The 13 labelled structures and the endpoints used for each (see Table 2 of the paper for the full labelling standard).*
+
 ## Contents
 
 ```
